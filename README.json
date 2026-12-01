@@ -558,7 +558,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T04:17:29.723Z",
+    "last_updated": "2026-12-01T11:54:59.477Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Unified Robot Description Format (URDF) libraries, tools and resources. ",
@@ -567,7 +567,7 @@
       "language": null,
       "license": null,
       "last_commit": "2026-08-05T18:21:25Z",
-      "open_issues": 1,
+      "open_issues": 2,
       "owner": "gbionics",
       "repo": "awesome-urdf",
       "stars": 170,
